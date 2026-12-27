@@ -1,0 +1,80 @@
+{
+  "last_updated": "2026-12-27T12:00:00Z",
+  "reporting_period": "2026-Q4 Rolling",
+  "summary": [
+    {
+      "code": "BC",
+      "name": "British Columbia",
+      "primary_mechanism": "Judicial Sale",
+      "raw_count": 1,
+      "confirmed_dupes_excluded": 0,
+      "possible_dupe_count": 0,
+      "metrics": {
+        "judicial_foreclosure_sales": {
+          "value": 1,
+          "source_disclosure": "BC Supreme Court registry orders + LTSA title transfers",
+          "estimated_accuracy_score": 0.90,
+          "accuracy_tier": "High",
+          "lag_days": 30
+        },
+        "power_of_sale_transfers": null,
+        "receiver_insolvency_sales": {
+          "value": 0,
+          "source_disclosure": "OSB insolvency filings",
+          "estimated_accuracy_score": 0.85,
+          "accuracy_tier": "High",
+          "lag_days": 45
+        },
+        "tax_sales": {
+          "value": 0,
+          "source_disclosure": "Municipal tax sale notices",
+          "estimated_accuracy_score": 0.65,
+          "accuracy_tier": "Medium",
+          "lag_days": 60
+        },
+        "active_distressed_listings_proxy": {
+          "value": 0,
+          "source_disclosure": "MLS remarks keyword scan (incomplete proxy)",
+          "estimated_accuracy_score": 0.45,
+          "accuracy_tier": "Proxy",
+          "lag_days": 1
+        }
+      }
+    }
+  ],
+  "files": [
+    {
+      "file_id": "BC-LTSA-012345678",
+      "jurisdiction": "BC",
+      "address_normalized": "123 MAIN ST VANCOUVER BC V5V 3H5",
+      "current_stage": "closed_transfer",
+      "dedup_status": "unique",
+      "matched_on": [],
+      "canonical_source_retained": "title_registry",
+      "suppressed_sources": [],
+      "stages": [
+        {
+          "stage": "filing",
+          "date": "2026-06-14",
+          "source_disclosure": "BC Supreme Court petition/filing",
+          "estimated_accuracy_score": 0.90,
+          "ref_id": "S264812"
+        },
+        {
+          "stage": "active_listing",
+          "date": "2026-08-03",
+          "source_disclosure": "MLS remarks proxy",
+          "estimated_accuracy_score": 0.45,
+          "ref_id": null
+        },
+        {
+          "stage": "closed_transfer",
+          "date": "2026-11-22",
+          "source_disclosure": "LTSA title transfer",
+          "estimated_accuracy_score": 0.95,
+          "ref_id": "CA9941201"
+        }
+      ]
+    }
+  ]
+}
