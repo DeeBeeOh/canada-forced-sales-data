@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T12:00:00Z",
+  "last_updated": "2026-12-28T18:32:33Z",
   "reporting_period": "2026-Q4 Rolling",
   "summary": [
     {
@@ -13,7 +13,7 @@
         "judicial_foreclosure_sales": {
           "value": 1,
           "source_disclosure": "BC Supreme Court registry orders + LTSA title transfers",
-          "estimated_accuracy_score": 0.90,
+          "estimated_accuracy_score": 0.9,
           "accuracy_tier": "High",
           "lag_days": 30
         },
@@ -57,7 +57,7 @@
           "stage": "filing",
           "date": "2026-06-14",
           "source_disclosure": "BC Supreme Court petition/filing",
-          "estimated_accuracy_score": 0.90,
+          "estimated_accuracy_score": 0.9,
           "ref_id": "S264812"
         },
         {
